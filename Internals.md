@@ -50,8 +50,6 @@ foreign_obj_type! {
 
 ensures that when the owned `StencilDescriptor` is dropped it will call `release` on the backing Objective-C object, leading to the memory being deallocated.
 
-When you call a method such as 
-
 [rust-objc]: https://github.com/SSheldon/rust-objc
 [rust-block]: https://github.com/SSheldon/rust-block
 [foreign-types]: https://github.com/sfackler/foreign-types
